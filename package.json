@@ -67,15 +67,15 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
-    "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "bumpp": "^12.3.0",
     "eslint": "^10.15.0",
     "eslint-plugin-format": "^2.0.1",
-    "lefthook": "^2.2.2",
+    "lefthook": "^2.2.4",
     "tsdown": "^0.23.7",
     "typescript": "6.0.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
